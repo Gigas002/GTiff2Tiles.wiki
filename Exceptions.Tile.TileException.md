@@ -1,0 +1,39 @@
+**Exceptions, happened in Tile.Tile class.**
+
+**Inherits from `System.Exception`.**
+
+# Namespace
+[GTiff2Tiles.Core.Exceptions.Tile](https://github.com/Gigas002/GTiff2Tiles/wiki/Exceptions.Tile)
+
+# Constructors
+
+**Description:**
+Creates new object with passed error message.
+
+**Syntax:**
+```c#
+public TileException(string errorMessage) : base(errorMessage)
+```
+
+**Parameters:**
+
+|     Type      |     Name     |  Description  |
+| :-----------: | :----------: | :-----------: |
+| System.String | errorMessage | Error message |
+
+
+**Description:**
+Creates new object with passed error message and a reference to the inner exception that is the cause of this exception.
+
+**Syntax:**
+```c#
+public TileException(string errorMessage, Exception innerException) : base(errorMessage, innerException)
+```
+
+**Parameters:**
+
+|       Type       |      Name      |   Description   |
+| :--------------: | :------------: | :-------------: |
+|  System.String   |  errorMessage  |  Error message  |
+| System.Exception | innerException | Inner exception |
+
