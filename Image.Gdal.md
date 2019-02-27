@@ -1,5 +1,10 @@
 **Gdal's method to work with input files.**
 
+- [Namespace](#namespace)
+- [Methods](#methods)
+  * [Warp](#warp)
+  * [Info](#info)
+
 # Namespace
 [GTiff2Tiles.Core.Image](https://github.com/Gigas002/GTiff2Tiles/wiki/Image)
 
