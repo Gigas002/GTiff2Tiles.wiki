@@ -6,7 +6,7 @@
   * [CheckOutputDirectory](#checkoutputdirectory)
 
 # Namespace
-[GTiff2Tiles.Core.Image](https://github.com/Gigas002/GTiff2Tiles/wiki/Helpers)
+[GTiff2Tiles.Core.Helpers](https://github.com/Gigas002/GTiff2Tiles/wiki/Helpers)
 
 # Methods
 
