@@ -1,5 +1,10 @@
 **Class with static methods for calculating some tile stuff.**
 
+- [Namespace](#namespace)
+- [Methods](#methods)
+  * [GetTileNumbersFromCoords](#gettilenumbersfromcoords)
+  * [TileBounds](#tilebounds)
+
 # Namespace
 [GTiff2Tiles.Core.Tile](https://github.com/Gigas002/GTiff2Tiles/wiki/Tile)
 
