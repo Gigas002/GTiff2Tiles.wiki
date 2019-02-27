@@ -8,7 +8,11 @@
 **Description:**
 Calculates the tile numbers for zoom which covers given lon/lat coordinates.
 
-**Syntax:** `public static (int tileMinX, int tileMinY, int tileMaxX, int tileMaxY) GetTileNumbersFromCoords(double minX, double minY, double maxX, double maxY, int zoom)`
+**Syntax:** 
+```c#
+public static (int tileMinX, int tileMinY, int tileMaxX, int tileMaxY) GetTileNumbersFromCoords(double minX, double minY,
+double maxX, double maxY, int zoom)
+```
 
 **Parameters:**
 
