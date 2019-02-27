@@ -37,3 +37,33 @@ double maxX, double maxY, int zoom)
 
 - [GTiff2Tiles.Core.Exceptions.Tile.TileException](https://github.com/Gigas002/GTiff2Tiles/wiki/Exceptions.Tile.TileException)
 
+## TileBounds
+**Description:**
+Calculates tile's coordinate borders for passed tiles numbers and zoom.
+
+**Syntax:**
+```c#
+public static (double minX, double minY, double maxX, double maxY) TileBounds(int tileX, int tileY, int zoom, bool isFlipY = true)
+```
+
+**Parameters:**
+
+|      Type      |  Name   |   Description   |
+| :------------: | :-----: | :-------------: |
+|  System.Int32  |  tileX  | Tile’s x number |
+|  System.Int32  |  tileY  | Tile’s y number |
+|  System.Int32  |  zoom   |   Tile’s zoom   |
+| System.Boolean | isFlipY | Should flip y?  |
+
+**Returns:**
+
+|     Type      | Name |    Description    |
+| :-----------: | :--: | :---------------: |
+| System.Double | minX | Minimum longitude |
+| System.Double | minY | Minimum latitude  |
+| System.Double | maxX | Maximum longitude |
+| System.Double | maxY | Maximum latitude  |
+
+**Throws:**
+
+- [GTiff2Tiles.Core.Exceptions.Tile.TileException](https://github.com/Gigas002/GTiff2Tiles/wiki/Exceptions.Tile.TileException)
