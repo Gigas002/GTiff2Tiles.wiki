@@ -1,4 +1,4 @@
-**Exceptions, happened in Tile.Tile class.**
+**Exceptions, happened in [Tile.Tile](https://github.com/Gigas002/GTiff2Tiles/wiki/Tile.Tile) class.**
 
 **Inherits from `System.Exception`.**
 
