@@ -2,7 +2,7 @@
 
 # Namespace: **GTiff2Tiles.Core.Tile**
 
-# Methods:
+# Methods
 
 ## GetTileNumbersFromCoords
 **Description:**
