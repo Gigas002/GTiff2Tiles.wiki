@@ -1,4 +1,4 @@
-Class with static methods for calculating some tile stuff.
+**Class with static methods for calculating some tile stuff.**
 
 # Namespace: **GTiff2Tiles.Core.Tile**
 
@@ -31,5 +31,5 @@ Calculates the tile numbers for zoom which covers given lon/lat coordinates.
 
 **Throws:**
 
-- [GTiff2Tiles.Core.Exceptions.Tile.TileException]()
+- [GTiff2Tiles.Core.Exceptions.Tile.TileException](https://github.com/Gigas002/GTiff2Tiles/wiki/Exceptions.Tile.TileException)
 
