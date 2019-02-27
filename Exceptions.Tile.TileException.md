@@ -2,6 +2,9 @@
 
 **Inherits from `System.Exception`.**
 
+- [Namespace](#namespace)
+- [Constructors](#constructors)
+
 # Namespace
 [GTiff2Tiles.Core.Exceptions.Tile](https://github.com/Gigas002/GTiff2Tiles/wiki/Exceptions.Tile)
 
