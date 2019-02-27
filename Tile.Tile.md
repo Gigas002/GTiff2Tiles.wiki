@@ -1,6 +1,7 @@
 **Class with static methods for calculating some tile stuff.**
 
-# Namespace: **GTiff2Tiles.Core.Tile**
+# Namespace
+[GTiff2Tiles.Core.Tile](https://github.com/Gigas002/GTiff2Tiles/wiki/Tile)
 
 # Methods
 
