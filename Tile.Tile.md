@@ -1,0 +1,35 @@
+Class with static methods for calculating some tile stuff.
+
+# Namespace: **GTiff2Tiles.Core.Tile**
+
+# Methods:
+
+## GetTileNumbersFromCoords
+**Description:**
+Calculates the tile numbers for zoom which covers given lon/lat coordinates.
+
+**Syntax:** `public static (int tileMinX, int tileMinY, int tileMaxX, int tileMaxY) GetTileNumbersFromCoords(double minX, double minY, double maxX, double maxY, int zoom)`
+
+**Parameters:**
+
+|     Type      | Name |    Description    |
+| :-----------: | :--: | :---------------: |
+| System.Double | minX | Minimum longitude |
+| System.Double | minY | Minimum latitude  |
+| System.Double | maxX | Maximum longitude |
+| System.Double | maxY | Maximum latitude  |
+| System.Int32  | zoom |    Tile's zoom    |
+
+**Returns:**
+
+|     Type     |   Name   |               Description                |
+| :----------: | :------: | :--------------------------------------: |
+| System.Int32 | tileMinX | Minimum tile’s x number for current zoom |
+| System.Int32 | tileMinY | Minimum tile’s y number for current zoom |
+| System.Int32 | tileMaxX | Maximum tile’s x number for current zoom |
+| System.Int32 | tileMaxY | Maximum tile’s y number for current zoom |
+
+**Throws:**
+
+- [GTiff2Tiles.Core.Exceptions.Tile.TileException]()
+
