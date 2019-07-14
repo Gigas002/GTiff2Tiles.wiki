@@ -2,8 +2,8 @@
 
 - [Namespace](#namespace)
 - [Methods](#methods)
-  * [GetTileNumbersFromCoords](#gettilenumbersfromcoords)
-  * [TileBounds](#tilebounds)
+  - [GetTileNumbersFromCoords](#gettilenumbersfromcoords)
+  - [TileBounds](#tilebounds)
 
 # Namespace
 [GTiff2Tiles.Core.Tile](https://github.com/Gigas002/GTiff2Tiles/wiki/Tile)
@@ -16,7 +16,7 @@ Calculates the tile numbers for zoom which covers given lon/lat coordinates.
 
 **Syntax:** 
 ```c#
-public static (int tileMinX, int tileMinY, int tileMaxX, int tileMaxY) GetTileNumbersFromCoords(double minX, double minY, double maxX, double maxY, int zoom)
+public static (int tileMinX, int tileMinY, int tileMaxX, int tileMaxY) GetTileNumbersFromCoords(double minX, double minY, double maxX, double maxY, int zoom, tmsCompatible)
 ```
 
 **Parameters:**
@@ -28,6 +28,7 @@ public static (int tileMinX, int tileMinY, int tileMaxX, int tileMaxY) GetTileNu
 | System.Double | maxX | Maximum longitude |
 | System.Double | maxY | Maximum latitude  |
 | System.Int32  | zoom |    Tile's zoom    |
+| System.Boolean | tmsCompatible | Do you want tms tiles on output?  |
 
 **Returns:**
 
@@ -48,7 +49,7 @@ Calculates tile's coordinate borders for passed tiles numbers and zoom.
 
 **Syntax:**
 ```c#
-public static (double minX, double minY, double maxX, double maxY) TileBounds(int tileX, int tileY, int zoom, bool isFlipY = true)
+public static (double minX, double minY, double maxX, double maxY) TileBounds(int tileX, int tileY, int zoom, bool tmsCompatible)
 ```
 
 **Parameters:**
@@ -58,7 +59,7 @@ public static (double minX, double minY, double maxX, double maxY) TileBounds(in
 |  System.Int32  |  tileX  | Tile’s x number |
 |  System.Int32  |  tileY  | Tile’s y number |
 |  System.Int32  |  zoom   |   Tile’s zoom   |
-| System.Boolean | isFlipY | Should flip y?  |
+| System.Boolean | tmsCompatible | Do you want tms tiles on output?  |
 
 **Returns:**
 
