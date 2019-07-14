@@ -41,7 +41,7 @@ public static void CheckDirectory(DirectoryInfo directoryInfo, bool? shouldBeEmp
 
 **Parameters:**
 
-|          Type           |        Name         |   Description    |
-| :---------------------: | :-----------------: | :--------------: |
-| System.IO.DirectoryInfo | outputDirectoryInfo | Output directory |
-| System.Boolean | shouldBeEmpty | Should directory be empty? If set `null`, emptyness doesn't check |
+|          Type           |        Name         |                         Description                          |
+| :---------------------: | :-----------------: | :----------------------------------------------------------: |
+| System.IO.DirectoryInfo | outputDirectoryInfo |                       Output directory                       |
+|     System.Boolean      |    shouldBeEmpty    | Should directory be empty? If set `null`, emptyness doesn't check |
