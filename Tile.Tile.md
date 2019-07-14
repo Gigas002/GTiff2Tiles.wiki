@@ -21,14 +21,14 @@ public static (int tileMinX, int tileMinY, int tileMaxX, int tileMaxY) GetTileNu
 
 **Parameters:**
 
-|     Type      | Name |    Description    |
-| :-----------: | :--: | :---------------: |
-| System.Double | minX | Minimum longitude |
-| System.Double | minY | Minimum latitude  |
-| System.Double | maxX | Maximum longitude |
-| System.Double | maxY | Maximum latitude  |
-| System.Int32  | zoom |    Tile's zoom    |
-| System.Boolean | tmsCompatible | Do you want tms tiles on output?  |
+|      Type      |     Name      |           Description            |
+| :------------: | :-----------: | :------------------------------: |
+| System.Double  |     minX      |        Minimum longitude         |
+| System.Double  |     minY      |         Minimum latitude         |
+| System.Double  |     maxX      |        Maximum longitude         |
+| System.Double  |     maxY      |         Maximum latitude         |
+|  System.Int32  |     zoom      |           Tile's zoom            |
+| System.Boolean | tmsCompatible | Do you want tms tiles on output? |
 
 **Returns:**
 
@@ -54,12 +54,12 @@ public static (double minX, double minY, double maxX, double maxY) TileBounds(in
 
 **Parameters:**
 
-|      Type      |  Name   |   Description   |
-| :------------: | :-----: | :-------------: |
-|  System.Int32  |  tileX  | Tile’s x number |
-|  System.Int32  |  tileY  | Tile’s y number |
-|  System.Int32  |  zoom   |   Tile’s zoom   |
-| System.Boolean | tmsCompatible | Do you want tms tiles on output?  |
+|      Type      |     Name      |           Description            |
+| :------------: | :-----------: | :------------------------------: |
+|  System.Int32  |     tileX     |         Tile’s x number          |
+|  System.Int32  |     tileY     |         Tile’s y number          |
+|  System.Int32  |     zoom      |           Tile’s zoom            |
+| System.Boolean | tmsCompatible | Do you want tms tiles on output? |
 
 **Returns:**
 
