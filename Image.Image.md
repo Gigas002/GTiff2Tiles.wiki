@@ -55,14 +55,14 @@ public async ValueTask GenerateTilesByJoining(DirectoryInfo outputDirectoryInfo,
 
 **Parameters:**
 
-|              Type               |        Name         |     Description      |
-| :-----------------------------: | :-----------------: | :------------------: |
-|     System.IO.DirectoryInfo     | outputDirectoryInfo |   Output directory   |
-|          System.Int32           |        minZ         | Minimum cropped zoom |
-|          System.Int32           |        maxZ         | Maximum cropped zoom |
-|          System.Boolean           |        tmsCompatible         | Do you want to create tms-compatible tiles? |
-| System.IProgress<System.Double> |      progress       |       Progress       |
-|          System.Int32           |    threadsCount     |    Threads count     |
+|              Type               |        Name         |                 Description                 |
+| :-----------------------------: | :-----------------: | :-----------------------------------------: |
+|     System.IO.DirectoryInfo     | outputDirectoryInfo |              Output directory               |
+|          System.Int32           |        minZ         |            Minimum cropped zoom             |
+|          System.Int32           |        maxZ         |            Maximum cropped zoom             |
+|         System.Boolean          |    tmsCompatible    | Do you want to create tms-compatible tiles? |
+| System.IProgress<System.Double> |      progress       |                  Progress                   |
+|          System.Int32           |    threadsCount     |                Threads count                |
 
 **Returns:**
 `System.Threading.Tasks.ValueTask`.
@@ -82,14 +82,14 @@ public async ValueTask GenerateTilesByCropping(DirectoryInfo outputDirectoryInfo
 
 **Parameters:**
 
-|              Type               |        Name         |     Description      |
-| :-----------------------------: | :-----------------: | :------------------: |
-|     System.IO.DirectoryInfo     | outputDirectoryInfo |   Output directory   |
-|          System.Int32           |        minZ         | Minimum cropped zoom |
-|          System.Int32           |        maxZ         | Maximum cropped zoom |
-|          System.Boolean           |        tmsCompatible         | Do you want to create tms-compatible tiles? |
-| System.IProgress<System.Double> |      progress       |       Progress       |
-|          System.Int32           |    threadsCount     |    Threads count     |
+|              Type               |        Name         |                 Description                 |
+| :-----------------------------: | :-----------------: | :-----------------------------------------: |
+|     System.IO.DirectoryInfo     | outputDirectoryInfo |              Output directory               |
+|          System.Int32           |        minZ         |            Minimum cropped zoom             |
+|          System.Int32           |        maxZ         |            Maximum cropped zoom             |
+|         System.Boolean          |    tmsCompatible    | Do you want to create tms-compatible tiles? |
+| System.IProgress<System.Double> |      progress       |                  Progress                   |
+|          System.Int32           |    threadsCount     |                Threads count                |
 
 **Returns:**
 `System.Threading.Tasks.ValueTask`.
