@@ -2,8 +2,8 @@
 
 - [Namespace](#namespace)
 - [Methods](#methods)
-  * [CheckInputFile](#checkinputfile)
-  * [CheckOutputDirectory](#checkoutputdirectory)
+  - [CheckInputFile](#checkinputfile)
+  - [CheckOutputDirectory](#checkoutputdirectory)
 
 # Namespace
 [GTiff2Tiles.Core.Helpers](https://github.com/Gigas002/GTiff2Tiles/wiki/Helpers)
@@ -13,7 +13,7 @@
 ## CheckInputFile
 
 **Description:**
-Checks the existance, projection, block and byte.
+Checks the existance, projection and type.
 
 **Syntax:**
 ```c#
