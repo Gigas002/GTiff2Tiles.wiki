@@ -2,9 +2,9 @@
 
 - [Namespace](#namespace)
 - [Constants](#constants)
-  * [Proj4](#proj4)
-  * [GdalInfo](#gdalinfo)
-  * [GdalWarp](#gdalwarp)
+  - [Proj4](#proj4)
+  - [GdalInfo](#gdalinfo)
+  - [GdalWarp](#gdalwarp)
 
 # Namespace
 [GTiff2Tiles.Core.Enums.Image](https://github.com/Gigas002/GTiff2Tiles/wiki/Enums.Image)
@@ -22,12 +22,11 @@
 
 |     Type      | Name  | Value |
 | :-----------: | :---: | :---: |
-| System.String | Block | Block |
-| System.String | Byte  | Byte  |
+| System.String | Byte  | Type=Byte  |
 
 ## GdalWarp
 
 |      Type       |       Name       |                            Value                             |
 | :-------------: | :--------------: | :----------------------------------------------------------: |
-| System.String[] | RepairTifOptions | "-overwrite", "-t_srs", "EPSG:4326", "-co", "TILED=YES", "-multi", "-srcnodata", "0", "-nosrcalpha", "-dstalpha", "0" |
+| System.String[] | RepairTifOptions | "-overwrite", "-t_srs", "EPSG:4326", "-multi", "-srcnodata", "0", "-of", "GTiff", "-ot", "Byte" |
 |  System.String  |   TempFileName   |                             Temp                             |
