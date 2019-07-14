@@ -4,8 +4,8 @@
 - [Properties](#properties)
 - [Constructor](#constructor)
 - [Methods](#methods)
-  * [GenerateTilesByJoining](#generatetilesbyjoining)
-  * [GenerateTilesByCropping](#generatetilesbycropping)
+  - [GenerateTilesByJoining](#generatetilesbyjoining)
+  - [GenerateTilesByCropping](#generatetilesbycropping)
 
 # Namespace
 [GTiff2Tiles.Core.Image](https://github.com/Gigas002/GTiff2Tiles/wiki/Image)
@@ -50,7 +50,7 @@ Create tiles. Crops input tiff only for lowest zoom and then join the higher one
 
 **Syntax:** 
 ```c#
-public async ValueTask GenerateTilesByJoining(DirectoryInfo outputDirectoryInfo, int minZ, int maxZ, IProgress<double> progress, int threadsCount)
+public async ValueTask GenerateTilesByJoining(DirectoryInfo outputDirectoryInfo, int minZ, int maxZ, bool tmsCompatible, IProgress<double> progress, int threadsCount)
 ```
 
 **Parameters:**
@@ -60,8 +60,12 @@ public async ValueTask GenerateTilesByJoining(DirectoryInfo outputDirectoryInfo,
 |     System.IO.DirectoryInfo     | outputDirectoryInfo |   Output directory   |
 |          System.Int32           |        minZ         | Minimum cropped zoom |
 |          System.Int32           |        maxZ         | Maximum cropped zoom |
+|          System.Boolean           |        tmsCompatible         | Do you want to create tms-compatible tiles? |
 | System.IProgress<System.Double> |      progress       |       Progress       |
 |          System.Int32           |    threadsCount     |    Threads count     |
+
+**Returns:**
+`System.Threading.Tasks.ValueTask`.
 
 **Throws:**
 
@@ -73,7 +77,7 @@ Crops input tiff for each zoom.
 
 **Syntax:** 
 ```c#
-public async ValueTask GenerateTilesByCropping(DirectoryInfo outputDirectoryInfo, int minZ, int maxZ, IProgress<double> progress, int threadsCount)
+public async ValueTask GenerateTilesByCropping(DirectoryInfo outputDirectoryInfo, int minZ, int maxZ, bool tmsCompatible, IProgress<double> progress, int threadsCount)
 ```
 
 **Parameters:**
@@ -83,8 +87,12 @@ public async ValueTask GenerateTilesByCropping(DirectoryInfo outputDirectoryInfo
 |     System.IO.DirectoryInfo     | outputDirectoryInfo |   Output directory   |
 |          System.Int32           |        minZ         | Minimum cropped zoom |
 |          System.Int32           |        maxZ         | Maximum cropped zoom |
+|          System.Boolean           |        tmsCompatible         | Do you want to create tms-compatible tiles? |
 | System.IProgress<System.Double> |      progress       |       Progress       |
 |          System.Int32           |    threadsCount     |    Threads count     |
+
+**Returns:**
+`System.Threading.Tasks.ValueTask`.
 
 **Throws:**
 
