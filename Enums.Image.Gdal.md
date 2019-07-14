@@ -20,9 +20,9 @@
 
 ## GdalInfo
 
-|     Type      | Name  | Value |
-| :-----------: | :---: | :---: |
-| System.String | Byte  | Type=Byte  |
+|     Type      | Name |   Value   |
+| :-----------: | :--: | :-------: |
+| System.String | Byte | Type=Byte |
 
 ## GdalWarp
 
