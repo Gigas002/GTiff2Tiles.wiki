@@ -17,7 +17,7 @@ Checks the existance, projection and type.
 
 **Syntax:**
 ```c#
-public static bool CheckInputFile(FileInfo inputFileInfo)
+public static async ValueTask<bool> CheckInputFile(FileInfo inputFileInfo)
 ```
 
 **Parameters:**
@@ -27,16 +27,16 @@ public static bool CheckInputFile(FileInfo inputFileInfo)
 |            System.IO.FileInfo            | inputFileInfo  |                  Input file                   |
 
 **Returns:**
-`System.Boolean`, `True` if no errors in input file, `False` otherwise
+`System.Threading.Tasks.ValueTask<bool>`, `True` if no errors in input file, `False` otherwise.
 
 ## CheckOutputDirectory
 
 **Description:**
-Checks, if can create the output directory and it's empty.
+Checks, if directory's path is not empty, creates directory if it doesn't exist and checks if it's empty or not.
 
 **Syntax:**
 ```c#
-public static void CheckOutputDirectory(DirectoryInfo outputDirectoryInfo)
+public static void CheckDirectory(DirectoryInfo directoryInfo, bool? shouldBeEmpty = null)
 ```
 
 **Parameters:**
@@ -44,3 +44,4 @@ public static void CheckOutputDirectory(DirectoryInfo outputDirectoryInfo)
 |          Type           |        Name         |   Description    |
 | :---------------------: | :-----------------: | :--------------: |
 | System.IO.DirectoryInfo | outputDirectoryInfo | Output directory |
+| System.Boolean | shouldBeEmpty | Should directory be empty? If set `null`, emptyness doesn't check |
