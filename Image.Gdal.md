@@ -2,21 +2,21 @@
 
 - [Namespace](#namespace)
 - [Methods](#methods)
-  - [Warp](#warp)
-  - [Info](#info)
+  - [WarpAsync](#warpasync)
+  - [InfoAsync](#infoasync)
 
 # Namespace
 [GTiff2Tiles.Core.Image](https://github.com/Gigas002/GTiff2Tiles/wiki/Image)
 
 # Methods
 
-## Warp
+## WarpAsync
 **Description:**
 Runs GdalWarp with passed parameters.
 
 **Syntax:**
 ```c#
-public static async ValueTask Warp(FileInfo inputFileInfo, FileInfo outputFileInfo, string[] options, OSGeo.GDAL.Gdal.GDALProgressFuncDelegate callback = null)
+public static async ValueTask WarpAsync(FileInfo inputFileInfo, FileInfo outputFileInfo, string[] options, OSGeo.GDAL.Gdal.GDALProgressFuncDelegate callback = null)
 ```
 
 **Parameters:**
@@ -31,13 +31,13 @@ public static async ValueTask Warp(FileInfo inputFileInfo, FileInfo outputFileIn
 **Returns:**
 `System.Threading.Tasks.ValueTask`.
 
-## Info
+## InfoAsync
 **Description:**
 Runs GdalInfo with passed parameters.
 
 **Syntax:**
 ```c#
-public static async ValueTask<string> Info(FileInfo inputFileInfo, string[] options = null)
+public static async ValueTask<string> InfoAsync(FileInfo inputFileInfo, string[] options = null)
 ```
 
 **Parameters:**
