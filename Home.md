@@ -1,6 +1,6 @@
 # Welcome to the GTiff2Tiles wiki!
 
-**Current API documentation is written for 1.3.0 version!**
+**Current API documentation is written for 1.4.0 version!**
 
 To use **GTiff2Tiles** library in your project, install the latest [nuget package](https://www.nuget.org/packages/GTiff2Tiles/) and add `GTiff2Tiles.Core` namespace to your classes.
 
