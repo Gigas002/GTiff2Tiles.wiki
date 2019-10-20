@@ -2,7 +2,7 @@
 
 - [Namespace](#namespace)
 - [Methods](#methods)
-  - [CheckInputFile](#checkinputfile)
+  - [CheckInputFileAsync](#checkinputfileasync)
   - [CheckOutputDirectory](#checkoutputdirectory)
 
 # Namespace
@@ -10,14 +10,14 @@
 
 # Methods
 
-## CheckInputFile
+## CheckInputFileAsync
 
 **Description:**
 Checks the existance, projection and type.
 
 **Syntax:**
 ```c#
-public static async ValueTask<bool> CheckInputFile(FileInfo inputFileInfo)
+public static async ValueTask<bool> CheckInputFileAsync(FileInfo inputFileInfo)
 ```
 
 **Parameters:**
