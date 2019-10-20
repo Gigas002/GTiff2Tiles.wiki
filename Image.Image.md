@@ -4,8 +4,8 @@
 - [Properties](#properties)
 - [Constructor](#constructor)
 - [Methods](#methods)
-  - [GenerateTilesByJoining](#generatetilesbyjoining)
-  - [GenerateTilesByCropping](#generatetilesbycropping)
+  - [GenerateTilesByJoiningAsync](#generatetilesbyjoiningasync)
+  - [GenerateTilesByCroppingAsync](#generatetilesbycroppingasync)
 
 # Namespace
 [GTiff2Tiles.Core.Image](https://github.com/Gigas002/GTiff2Tiles/wiki/Image)
@@ -44,13 +44,13 @@ public Image(FileInfo inputFileInfo)
 
 # Methods
 
-## GenerateTilesByJoining
+## GenerateTilesByJoiningAsync
 **Description:**
 Create tiles. Crops input tiff only for lowest zoom and then join the higher ones from it.
 
 **Syntax:** 
 ```c#
-public async ValueTask GenerateTilesByJoining(DirectoryInfo outputDirectoryInfo, int minZ, int maxZ, bool tmsCompatible, IProgress<double> progress, int threadsCount)
+public async ValueTask GenerateTilesByJoiningAsync(DirectoryInfo outputDirectoryInfo, int minZ, int maxZ, bool tmsCompatible, IProgress<double> progress, int threadsCount)
 ```
 
 **Parameters:**
@@ -71,13 +71,13 @@ public async ValueTask GenerateTilesByJoining(DirectoryInfo outputDirectoryInfo,
 
 - [GTiff2Tiles.Core.Exceptions.Image.ImageException](https://github.com/Gigas002/GTiff2Tiles/wiki/Exceptions.Image.ImageException)
 
-## GenerateTilesByCropping
+## GenerateTilesByCroppingAsync
 **Description:**
 Crops input tiff for each zoom.
 
 **Syntax:** 
 ```c#
-public async ValueTask GenerateTilesByCropping(DirectoryInfo outputDirectoryInfo, int minZ, int maxZ, bool tmsCompatible, IProgress<double> progress, int threadsCount)
+public async ValueTask GenerateTilesByCroppingAsync(DirectoryInfo outputDirectoryInfo, int minZ, int maxZ, bool tmsCompatible, IProgress<double> progress, int threadsCount)
 ```
 
 **Parameters:**
